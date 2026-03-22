@@ -1,0 +1,6 @@
+discord.py
+twitchio==2.10.0
+pillow
+PyDrive2
+async-tkinter-loop
+keyboard
